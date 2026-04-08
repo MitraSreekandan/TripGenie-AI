@@ -1,16 +1,90 @@
-# React + Vite
+# ✈️ TripGenie AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**TripGenie AI** is an intelligent travel planning web app that helps you plan trips effortlessly using AI-powered suggestions. From itinerary generation to budget tracking and real-time currency conversion — TripGenie has it all.
 
-Currently, two official plugins are available:
+🌐 **Live App:** [https://tripgenie-ai.netlify.app](https://tripgenie-ai.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🤖 **AI Chatbot** — Get smart travel recommendations and answers to your travel questions
+- 🗺️ **Interactive Map Tracker** — Visualize your journey and destinations on a live map
+- 📅 **Itinerary Planner** — Build detailed day-by-day travel plans
+- 💰 **Budget Manager** — Track your travel expenses and stay within budget
+- 💱 **Currency Converter** — Convert currencies in real-time while traveling
+- 🧳 **Journey Logger** — Save and revisit your past travels
+- 👤 **User Profile** — Personalize your travel experience
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React 19 | Frontend UI framework |
+| Vite | Fast build tool & dev server |
+| React Router | Client-side navigation |
+| Leaflet / React-Leaflet | Interactive maps |
+| Chart.js / React-Chartjs-2 | Budget & data visualization |
+| Netlify | Hosting & deployment |
+
+---
+
+## 📦 Getting Started
+
+### Prerequisites
+- Node.js (v18+)
+- npm
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/MitraSreekandan/TripGenie-AI.git
+cd TripGenie-AI
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+The app will be running at `http://localhost:5173`
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── components/       # Reusable UI components (Navbar, ChatBot, Map, etc.)
+├── pages/            # App pages (Dashboard, Itinerary, Budget, etc.)
+├── assets/           # Images and static assets
+├── App.jsx           # Main app with routing
+└── main.jsx          # Entry point
+```
+
+---
+
+## 🌍 Deployment
+
+This project is deployed on **Netlify**. Any push to the `main` branch can trigger an automatic redeploy.
+
+---
+
+## 👩‍💻 Author
+
+**Mitra Sreekandan**  
+GitHub: [@MitraSreekandan](https://github.com/MitraSreekandan)
+
+---
+
+> Built with ❤️ using React + Vite
