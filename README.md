@@ -2,6 +2,8 @@
 
 **TripGenie AI** is an intelligent travel planning web app that helps you plan trips effortlessly using AI-powered suggestions. From itinerary generation to budget tracking and real-time currency conversion — TripGenie has it all.
 
+> 🎧 *Built with vibe coding — crafted through creativity, intuition, and AI-assisted development.*
+
 🌐 **Live App:** [https://tripgenie-ai.netlify.app](https://tripgenie-ai.netlify.app)
 
 ---
@@ -87,4 +89,4 @@ GitHub: [@MitraSreekandan](https://github.com/MitraSreekandan)
 
 ---
 
-> Built with ❤️ using React + Vite
+> Built with ❤️ using React + Vite &nbsp;|&nbsp; 🎧 Made with **vibe coding**
