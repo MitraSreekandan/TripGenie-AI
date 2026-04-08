@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import Auth from './pages/Auth';
 import Onboarding from './pages/Onboarding';
 import Dashboard from './pages/Dashboard';
@@ -29,19 +29,18 @@ function App() {
           <Route path="/journeys" element={<Journeys />} />
           <Route path="*" element={<Navigate to="/auth" />} />
         </Routes>
-        {/* Global Floating ChatBot — shown on all authenticated pages */}
+        {/* Global Floating ChatBot — shown on all app pages except auth/onboarding */}
         <ChatBotWrapper />
       </div>
     </BrowserRouter>
   );
 }
 
-// Only show ChatBot when user is logged in and not on auth/onboarding
+// Show ChatBot on all pages except /auth and /onboarding
 const ChatBotWrapper = () => {
-  const path = window.location.pathname;
-  const isAuth = NO_CHATBOT_ROUTES.some(r => path.startsWith(r));
-  const user = localStorage.getItem('user');
-  if (isAuth || !user) return null;
+  const location = useLocation();
+  const isAuthPage = NO_CHATBOT_ROUTES.some(r => location.pathname.startsWith(r));
+  if (isAuthPage) return null;
   return <ChatBot />;
 };
 
