@@ -46,5 +46,5 @@ This is a **vibe coding** project — built by writing natural language prompts 
 
 ## 👩‍💻 Author
 
-**Mitra Sreekandan**
+**Mitra Sreekandan**  
 BE CSE, 2nd Year — Sri Krishna College of Technology (SKCT)
