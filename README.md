@@ -1,92 +1,50 @@
 # ✈️ TripGenie AI
 
-**TripGenie AI** is an intelligent travel planning web app that helps you plan trips effortlessly using AI-powered suggestions. From itinerary generation to budget tracking and real-time currency conversion — TripGenie has it all.
+## Overview
 
-> 🎧 *Built with vibe coding — crafted through creativity, intuition, and AI-assisted development.*
+An AI-powered travel planning web app that helps users plan trips effortlessly.
+From itinerary generation to budget tracking and real-time currency conversion —
+TripGenie covers the full travel planning experience.
 
-🌐 **Live App:** [https://tripgenie-ai.netlify.app](https://tripgenie-ai.netlify.app)
+> *Vibe coded from scratch to deployment using Antigravity AI.*
 
----
-
-## 🚀 Features
-
-- 🤖 **AI Chatbot** — Get smart travel recommendations and answers to your travel questions
-- 🗺️ **Interactive Map Tracker** — Visualize your journey and destinations on a live map
-- 📅 **Itinerary Planner** — Build detailed day-by-day travel plans
-- 💰 **Budget Manager** — Track your travel expenses and stay within budget
-- 💱 **Currency Converter** — Convert currencies in real-time while traveling
-- 🧳 **Journey Logger** — Save and revisit your past travels
-- 👤 **User Profile** — Personalize your travel experience
+🌐 **Live App:** https://tripgenie-ai.netlify.app
 
 ---
 
-## 🛠️ Tech Stack
+## ✨ Features
 
-| Technology | Purpose |
-|---|---|
-| React 19 | Frontend UI framework |
-| Vite | Fast build tool & dev server |
-| React Router | Client-side navigation |
-| Leaflet / React-Leaflet | Interactive maps |
-| Chart.js / React-Chartjs-2 | Budget & data visualization |
-| Netlify | Hosting & deployment |
-
----
-
-## 📦 Getting Started
-
-### Prerequisites
-- Node.js (v18+)
-- npm
-
-### Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/MitraSreekandan/TripGenie-AI.git
-cd TripGenie-AI
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
-The app will be running at `http://localhost:5173`
-
-### Build for Production
-
-```bash
-npm run build
-```
+- **AI Chatbot** — Smart travel recommendations and answers to travel questions
+- **Interactive Map Tracker** — Visualize journey and destinations on a live map
+- **Itinerary Planner** — Build detailed day-by-day travel plans
+- **Budget Manager** — Track travel expenses and stay within budget
+- **Currency Converter** — Real-time currency conversion while traveling
+- **Journey Logger** — Save and revisit past travels
+- **User Profile** — Personalize the travel experience
 
 ---
 
-## 📁 Project Structure
+## 🛠️ Approach
 
-```
-src/
-├── components/       # Reusable UI components (Navbar, ChatBot, Map, etc.)
-├── pages/            # App pages (Dashboard, Itinerary, Budget, etc.)
-├── assets/           # Images and static assets
-├── App.jsx           # Main app with routing
-└── main.jsx          # Entry point
-```
+This is a **vibe coding** project — built by writing natural language prompts describing the features and UI, and iterating based on the output.
+
+- Defined the app idea and feature set as a prompt
+- Used **Antigravity AI** to generate the full codebase
+- Re-prompted to fix issues and improve the output until it looked right
+- Deployed live to **Netlify** using Antigravity AI's deployment assistance
 
 ---
 
-## 🌍 Deployment
+## 💡 What I Learned
 
-This project is deployed on **Netlify**. Any push to the `main` branch can trigger an automatic redeploy.
+- How to clearly describe a product idea as a prompt so the AI understands exactly what to build
+- Breaking a web app into smaller features and prompting for them one by one
+- That vibe coding is not just typing prompts — it needs clear thinking about what you want before you prompt
+- How to take an app from idea to live deployment without writing code manually
 
 ---
 
 ## 👩‍💻 Author
 
-**Mitra Sreekandan**  
-GitHub: [@MitraSreekandan](https://github.com/MitraSreekandan)
-
----
-
-> Built with ❤️ using React + Vite &nbsp;|&nbsp; 🎧 Made with **vibe coding**
+**Mitra Sreekandan**
+BE CSE, 2nd Year — Sri Krishna College of Technology (SKCT)
